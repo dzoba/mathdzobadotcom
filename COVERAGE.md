@@ -129,3 +129,16 @@ Full-folder check of the three projects first read from status files:
   output.
 - krenn-gu-ghz-graphs: 74 files, all plans and literature notes, with no run
   output.
+
+Second search, with different wording ("this settles", "this resolves", "this
+answers", "answers the open question", "disproves", "counterexample to",
+"first ever"), across the same notes. Every hit falls into one group:
+- rows already on the page (Venn 17/19/23, 8-Venn, 56 seven-Venns);
+- internal steps of the magic-square work. The Auel–Singer Remark A.2 answer
+  is part of the curve classification in the partial-theorems row.
+- other people's work:
+  - the skew-Hadamard "settles" lines (539, order 18, order 3732) come from a
+    third-party repo saved under `skew-hadamard/sources/kumar/`;
+  - the Carathéodory, Jacobian and periodic-tiling counterexamples are quoted
+    from reports on others' results;
+- targets, referee instructions, or plans.
