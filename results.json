@@ -1,0 +1,306 @@
+[
+  {
+    "title": "Simple symmetric Venn diagrams with 17 and 19 curves",
+    "date": "2026-09-17",
+    "size": "big",
+    "note": "The first known for 17 and 19 curves. The largest before was 13 (Mamakani and Ruskey, 2012). Checked by two independent checkers and a Lean proof.",
+    "links": [
+      {
+        "label": "arXiv:2609.26546",
+        "href": "https://arxiv.org/abs/2609.26546"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.22885649"
+      },
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/venn-diagrams-23-curves"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/venn17"
+      }
+    ]
+  },
+  {
+    "title": "Simple symmetric Venn diagrams with 23 curves",
+    "date": "2026-10-05",
+    "size": "big",
+    "note": "The next prime after 19. Found with the same method, checked the same way, and added to the paper.",
+    "links": [
+      {
+        "label": "arXiv:2609.26546",
+        "href": "https://arxiv.org/abs/2609.26546"
+      },
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/venn-diagrams-23-curves"
+      }
+    ]
+  },
+  {
+    "title": "New lower bounds in Brouwer's table of binary constant-weight codes",
+    "date": "2026-10-09",
+    "size": "medium",
+    "note": "Codes larger than the listed records, found by prescribed-automorphism search. Brouwer updated the table, which now credits six entries to Dzoba.",
+    "links": [
+      {
+        "label": "arXiv:2610.24025",
+        "href": "https://arxiv.org/abs/2610.24025"
+      },
+      {
+        "label": "Table",
+        "href": "https://aeb.win.tue.nl/codes/Andw.html"
+      },
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/constant-weight-codes"
+      }
+    ]
+  },
+  {
+    "title": "Optimal single-track Gray codes for every odd prime up to 47",
+    "date": "2026-10-10",
+    "size": "medium",
+    "note": "Period 2^n − 2, from Gray-ordered necklaces. A Lean-checked theorem reduces the general case to the Degni–Drisko necklace conjecture.",
+    "links": [
+      {
+        "label": "arXiv:2610.24758",
+        "href": "https://arxiv.org/abs/2610.24758"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/single-track-gray-codes"
+      }
+    ]
+  },
+  {
+    "title": "Quantum codes [[20,11,4]] and [[43,32,4]]",
+    "date": "2026-10-11",
+    "size": "medium",
+    "note": "Each meets the upper bound of 4 in Grassl's code tables, which list 3 as the best known.",
+    "links": [
+      {
+        "label": "arXiv:2610.24025",
+        "href": "https://arxiv.org/abs/2610.24025"
+      }
+    ]
+  },
+  {
+    "title": "Costas arrays of orders 32 and 33: one symmetry family ruled out",
+    "date": "2026-10-16",
+    "size": "small",
+    "note": "Ruled out the whole family of symmetric arrays that contains the Welch arrays. Orders 32 and 33 have been open since 1984; no array was found.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/costas-arrays"
+      }
+    ]
+  },
+  {
+    "title": "An 8-Venn diagram with 37 crossings, the minimum",
+    "date": "2026-10-17",
+    "size": "big",
+    "note": "Meets the 1998 lower bound, settling the first open case of the Bultena–Ruskey conjecture and a question asked in \"On Minimum Venn Diagrams\".",
+    "links": [
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.23464443"
+      },
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/minimum-venn-diagram-8"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/minimum-venn-diagram-8"
+      }
+    ]
+  },
+  {
+    "title": "Seven covering arrays below the November 2024 tables",
+    "date": "2026-10-17",
+    "size": "medium",
+    "note": "Strength 3 and 4, for example CA(165; 3, 7, 5) against a listed 170. The tables are no longer maintained.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/covering-arrays"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/covering-arrays-2026"
+      }
+    ]
+  },
+  {
+    "title": "A 9-Venn diagram with 73 crossings",
+    "date": "2026-10-19",
+    "size": "medium",
+    "note": "The previous best was 80. Glued from the two 37-crossing 8-Venns, and doubling gives new bounds up to 15 curves.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/venn-diagram-9-curves-73"
+      }
+    ]
+  },
+  {
+    "title": "A simple Venn diagram is monotone if it has no local minimum",
+    "date": "2026-10-21",
+    "size": "small",
+    "note": "A short proof. It may already be known.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/monotone-venn-diagrams"
+      }
+    ]
+  },
+  {
+    "title": "No Brunnian link among 370,888 layered 11-Venn diagrams",
+    "date": "2026-10-21",
+    "size": "small",
+    "note": "A negative search result over cylindrical wirings, with no proof that the search was complete.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/layered-venn-diagrams-brunnian"
+      }
+    ]
+  },
+  {
+    "title": "Bremner's degree-8 magic square family never gets a seventh square",
+    "date": "2026-10-24",
+    "size": "big",
+    "note": "The genus 3 curve Bremner left open in 2001 has no rational points beyond the obvious ones.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/bremner-magic-squares-genus-3"
+      }
+    ]
+  },
+  {
+    "title": "There are exactly 56 simple symmetric 7-Venn diagrams",
+    "date": "2026-10-25",
+    "size": "big",
+    "note": "A SAT search with a checked proof of unsatisfiability shows the 33 known non-monotone ones are all of them, answering a 2010 open question.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/seven-venn-diagrams-56"
+      }
+    ]
+  },
+  {
+    "title": "Cyclic 9-bit Beckett-Gray codes",
+    "date": "2026-10-31",
+    "size": "big",
+    "note": "None was known for 9 or more bits, listed as open in Mütze's survey of Gray codes. Two inequivalent codes, with a Lean kernel proof.",
+    "links": [
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.23936430"
+      },
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/beckett-gray-9"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/beckett-gray-codes"
+      }
+    ]
+  },
+  {
+    "title": "Monotone simple symmetric Venn diagrams with 17 and 19 curves",
+    "date": "2026-11-14",
+    "size": "medium",
+    "note": "Five monotone 17s and one 19, so they can be drawn with convex curves. The largest published monotone one had 13 curves.",
+    "links": [
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/venn17/tree/main/monotone"
+      }
+    ]
+  },
+  {
+    "title": "The smallest known magic squares of fourth powers (12×12) and fifth powers (20×20)",
+    "date": "2026-11-21",
+    "size": "medium",
+    "note": "A 14×14 of fourth powers came first, then these two. Christian Boyer's multimagie.com lists both as the smallest known."
+  },
+  {
+    "title": "Flexagon designs not found in the literature",
+    "date": "2026-11-29",
+    "size": "small",
+    "note": "A simulator that folds paper strips as rigid geometry turned up several, including a ten-faced flexagon made of squares.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/flexagon-lab"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dzoba/flexagon-lab"
+      }
+    ]
+  },
+  {
+    "title": "Goldbug numbers larger than 6142",
+    "date": "2026-12-02",
+    "size": "big",
+    "note": "OEIS A306746 had five terms, and a $4,000 prize was offered for any larger one. Found by construction rather than search: 29 so far, from 36 to 100 digits. An exhaustive search also shows none between 6142 and 1.078×10^12.",
+    "links": [
+      {
+        "label": "OEIS A306746",
+        "href": "https://oeis.org/A306746"
+      }
+    ]
+  },
+  {
+    "title": "A new solution of the generalised Fermat equation x^7 + 2y^2 = z^3",
+    "date": "2026-12-09",
+    "size": "big",
+    "note": "26823^7 + 2·1451071247740792^2 = 24216156455^3. It is missing from Table 1.4 of the Ratcliffe–Grechuk survey, so it answers their Open Question 1.11; it will be added to the survey. It also gives a new Gaussian Fermat–Catalan example of signature (3,7,2).",
+    "links": [
+      {
+        "label": "Survey",
+        "href": "https://arxiv.org/abs/2412.11933"
+      }
+    ]
+  },
+  {
+    "title": "26 proper Gaussian amicable pairs",
+    "date": "2026-12-09",
+    "size": "small",
+    "note": "Non-real amicable pairs under Pegg's convention, each checked by three independent programs. Three are also proved in Lean.",
+    "links": [
+      {
+        "label": "Neglected Gaussians",
+        "href": "https://www.mathpuzzle.com/Gaussians.html"
+      }
+    ]
+  },
+  {
+    "title": "A Golomb ruler with quality b = 48.965",
+    "date": "2026-12-10",
+    "size": "medium",
+    "note": "A Singer ruler over GF(2^23): 8,388,578 marks and length 70,367,419,369,991. The best previously known was 47.70."
+  },
+  {
+    "title": "No rectangle can be tiled by the squares 1 to n for any n up to 44",
+    "date": "2026-12-10",
+    "size": "small",
+    "note": "Checked by two separately written solvers. Published searches stopped at n = 32."
+  },
+  {
+    "title": "An 11×11 magic square of fourth powers and an 18×18 of fifth powers",
+    "date": "2026-12-18",
+    "size": "medium",
+    "note": "Smaller than the 12×12 and 20×20 listed below, and each checked in Python and PARI/GP. Sent to Christian Boyer on 18 December 2026 and not yet confirmed."
+  }
+]

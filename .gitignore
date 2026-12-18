@@ -1,0 +1,16 @@
+# Build output. GitHub Actions builds dist/ on every push, so it isn't committed.
+dist/
+
+# Dependencies (the build has none today)
+node_modules/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local caches and logs
+.cache/
+*.log

@@ -1,0 +1,15 @@
+{
+  "name": "math-dzoba-com",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A list of Chris Dzoba's math results, served at math.dzoba.com",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "start": "node scripts/build.mjs && node scripts/preview.mjs"
+  }
+}
