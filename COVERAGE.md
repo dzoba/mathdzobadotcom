@@ -121,3 +121,11 @@ applications. mols10 and related-problems-2026-10 state targets ("a pack of 8
 would be a new record") or quote published papers. next-problem-2026-10 and
 quantum-tcount quote other people's papers. utility-problems is a hypothetical.
 The other 25 folders have no such claim.
+
+Full-folder check of the three projects first read from status files:
+- conway-99-graph: 3,968 files. Every one of its 29 `.result` run outputs
+  reports `matrices 0`, so no graph was found.
+- type-ii-72-code: 33 files, all plans and literature notes, with no run
+  output.
+- krenn-gu-ghz-graphs: 74 files, all plans and literature notes, with no run
+  output.
