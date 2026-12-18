@@ -85,7 +85,7 @@ ${m.items.map((r) => entry(r)).join('\n')}
     </section>`
 }
 
-// Biggest first; by rank (most impressive first) within each size.
+// Largest first: by size, then by rank within each size.
 function sizeSection(k) {
   const items = results.filter((r) => r.size === k).sort((a, b) => a.rank - b.rank)
   if (!items.length) return ''
@@ -105,7 +105,7 @@ const key = Object.entries(SIZES)
   .map(([k, s]) => `<li class="${k}"><span class="sample">${s.label}</span> ${esc(s.means)} (${counts[k]})</li>`)
   .join('\n        ')
 
-const page = (main, { title = 'Math results by Chris Dzoba', path: urlPath = '/', order = 'most impressive first', view = 'size' } = {}) => `<!doctype html>
+const page = (main, { title = 'Math results by Chris Dzoba', path: urlPath = '/', order = 'largest first', view = 'size' } = {}) => `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -215,7 +215,7 @@ const intro = (view) => `    <header>
         ${key}
       </ul>
       <nav class="sort" aria-label="Order">
-        ${view === 'size' ? '<span aria-current="page">Most impressive first</span>' : '<a href="/">Most impressive first</a>'}
+        ${view === 'size' ? '<span aria-current="page">Largest first</span>' : '<a href="/">Largest first</a>'}
         ${view === 'date' ? '<span aria-current="page">Newest first</span>' : '<a href="/by-date/">Newest first</a>'}
       </nav>
     </header>`
@@ -229,7 +229,7 @@ const home = page(
   `${intro('size')}
 ${Object.keys(SIZES).map(sizeSection).filter(Boolean).join('\n')}
 ${footer}`,
-  { order: 'most impressive first', view: 'size' },
+  { order: 'largest first', view: 'size' },
 )
 
 const byDate = page(

@@ -1,7 +1,7 @@
 # CLAUDE.md — math.dzoba.com
 
 Chris's math results: title, date, and how big each one
-is, in two orders: most impressive first at `/` (by size, then `rank`) and newest
+is, in two orders: largest first at `/` (by size, then `rank`) and newest
 first at `/by-date/`. `/by-size/` redirects to `/`.
 Static, no dependencies. `npm run build` writes `dist/`; pushing to `main`
 deploys it through GitHub Pages (same setup as art.dzoba.com). DNS is a GoDaddy
@@ -50,7 +50,7 @@ Pick by what the result does, not by how hard it was:
 The page sets each title's type size from this field, so the rating is the
 design. Keep `big` rare.
 
-`rank` orders the biggest-first view within each size: 1 is the most impressive
+`rank` orders the largest-first view within each size: 1 is the largest
 result overall, and no two results share a rank. Inserting a result means
 renumbering the ones below it. Sizes and ranks were last reviewed on 2026-12-18
 by GPT-6.3 Astra (via Codex), checked against the sources before applying.
