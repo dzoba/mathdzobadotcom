@@ -79,11 +79,15 @@
     "title": "Quantum codes [[20,11,4]] and [[43,32,4]]",
     "date": "2026-10-11",
     "size": "medium",
-    "note": "Each meets the upper bound of 4 in Grassl's code tables, which list 3 as the best known.",
+    "note": "Each meets the upper bound of 4 in Grassl's code tables, which list 3 as the best known. Michel de Messieres found codes with the same parameters independently and posted them to Zenodo the same day.",
     "links": [
       {
         "label": "arXiv:2610.24025",
         "href": "https://arxiv.org/abs/2610.24025"
+      },
+      {
+        "label": "de Messieres, Zenodo",
+        "href": "https://zenodo.org/records/23303035"
       }
     ]
   },
