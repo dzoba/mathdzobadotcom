@@ -105,7 +105,7 @@ const key = Object.entries(SIZES)
   .map(([k, s]) => `<li class="${k}"><span class="sample">${s.label}</span> ${esc(s.means)} (${counts[k]})</li>`)
   .join('\n        ')
 
-const page = (main, { title = 'Math results by Chris Dzoba', path: urlPath = '/', order = 'newest first', view = 'date' } = {}) => `<!doctype html>
+const page = (main, { title = 'Math results by Chris Dzoba', path: urlPath = '/', order = 'most impressive first', view = 'size' } = {}) => `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -215,8 +215,8 @@ const intro = (view) => `    <header>
         ${key}
       </ul>
       <nav class="sort" aria-label="Order">
-        ${view === 'date' ? '<span aria-current="page">Newest first</span>' : '<a href="/">Newest first</a>'}
-        ${view === 'size' ? '<span aria-current="page">Biggest first</span>' : '<a href="/by-size/">Biggest first</a>'}
+        ${view === 'size' ? '<span aria-current="page">Most impressive first</span>' : '<a href="/">Most impressive first</a>'}
+        ${view === 'date' ? '<span aria-current="page">Newest first</span>' : '<a href="/by-date/">Newest first</a>'}
       </nav>
     </header>`
 
@@ -225,16 +225,32 @@ const footer = `    <footer>
       <p><a href="https://dzoba.com">dzoba.com</a><a href="https://arxiv.org/search/?searchtype=author&amp;query=Dzoba%2C+Chris">arXiv</a><a href="https://zenodo.org/search?q=creators.name%3A%22Dzoba%2C%20Chris%22">Zenodo</a><a href="https://github.com/dzoba">GitHub</a></p>
     </footer>`
 
-const home = page(`${intro('date')}
-${months.map(month).join('\n')}
-${footer}`)
-
-const bySize = page(
+const home = page(
   `${intro('size')}
 ${Object.keys(SIZES).map(sizeSection).filter(Boolean).join('\n')}
 ${footer}`,
-  { title: 'Math results by size · Chris Dzoba', path: '/by-size/', order: 'biggest first', view: 'size' },
+  { order: 'most impressive first', view: 'size' },
 )
+
+const byDate = page(
+  `${intro('date')}
+${months.map(month).join('\n')}
+${footer}`,
+  { title: 'Math results, newest first · Chris Dzoba', path: '/by-date/', order: 'newest first', view: 'date' },
+)
+
+// The ranked view used to live at /by-size/; send old links home.
+const movedHome = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Math results by Chris Dzoba</title>
+  <link rel="canonical" href="https://math.dzoba.com/">
+  <meta http-equiv="refresh" content="0; url=/">
+</head>
+<body><p>This list is now at <a href="/">math.dzoba.com</a>.</p></body>
+</html>
+`
 
 const notFound = page(
   `    <header>
@@ -248,7 +264,9 @@ fs.rmSync(DIST, { recursive: true, force: true })
 fs.mkdirSync(DIST, { recursive: true })
 fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true })
 fs.writeFileSync(path.join(DIST, 'index.html'), home)
+fs.mkdirSync(path.join(DIST, 'by-date'), { recursive: true })
+fs.writeFileSync(path.join(DIST, 'by-date', 'index.html'), byDate)
 fs.mkdirSync(path.join(DIST, 'by-size'), { recursive: true })
-fs.writeFileSync(path.join(DIST, 'by-size', 'index.html'), bySize)
+fs.writeFileSync(path.join(DIST, 'by-size', 'index.html'), movedHome)
 fs.writeFileSync(path.join(DIST, '404.html'), notFound)
 console.log(`Built ${results.length} results into dist/ (${counts.big} big, ${counts.medium} medium, ${counts.small} small).`)

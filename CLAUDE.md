@@ -1,7 +1,8 @@
 # CLAUDE.md — math.dzoba.com
 
 Chris's math results: title, date, and how big each one
-is, in two orders: newest first at `/` and biggest first at `/by-size/`.
+is, in two orders: most impressive first at `/` (by size, then `rank`) and newest
+first at `/by-date/`. `/by-size/` redirects to `/`.
 Static, no dependencies. `npm run build` writes `dist/`; pushing to `main`
 deploys it through GitHub Pages (same setup as art.dzoba.com). DNS is a GoDaddy
 CNAME `math` -> `dzoba.github.io`; `public/CNAME` holds the custom domain.
