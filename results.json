@@ -43,7 +43,7 @@
     "title": "New lower bounds in Brouwer's table of binary constant-weight codes",
     "date": "2026-10-09",
     "size": "medium",
-    "note": "Codes larger than the listed records, found by prescribed-automorphism search. Brouwer updated the table, which now credits six entries to Dzoba.",
+    "note": "Codes larger than the listed records, found by prescribed-automorphism search. Brouwer updated the table, which credits several entries to Dzoba.",
     "links": [
       {
         "label": "arXiv:2610.24025",
@@ -123,7 +123,7 @@
     "title": "Seven covering arrays below the November 2024 tables",
     "date": "2026-10-17",
     "size": "medium",
-    "note": "Strength 3 and 4, for example CA(165; 3, 7, 5) against a listed 170. The tables are no longer maintained.",
+    "note": "Strength 3 and 4, for example CA(165; 3, 7, 5) against a listed 170.",
     "links": [
       {
         "label": "Post",
@@ -229,9 +229,9 @@
   },
   {
     "title": "The smallest known magic squares of fourth powers (12×12) and fifth powers (20×20)",
-    "date": "2026-11-21",
+    "date": "2026-11-22",
     "size": "medium",
-    "note": "A 14×14 of fourth powers came first, then these two. Christian Boyer's multimagie.com lists both as the smallest known."
+    "note": "Christian Boyer's December 2026 update to multimagie.com lists both as the smallest known. A 14×14 of fourth powers came a day earlier."
   },
   {
     "title": "Flexagon designs not found in the literature",
@@ -265,7 +265,7 @@
     "title": "A new solution of the generalised Fermat equation x^7 + 2y^2 = z^3",
     "date": "2026-12-09",
     "size": "big",
-    "note": "26823^7 + 2·1451071247740792^2 = 24216156455^3. It is missing from Table 1.4 of the Ratcliffe–Grechuk survey, so it answers their Open Question 1.11; it will be added to the survey. It also gives a new Gaussian Fermat–Catalan example of signature (3,7,2).",
+    "note": "26823^7 + 2·1451071247740792^2 = 24216156455^3. It is missing from Table 1.4 of the Ratcliffe–Grechuk survey, which lists every known solution, so it answers their Open Question 1.11. It also gives a new Gaussian Fermat–Catalan example of signature (3,7,2).",
     "links": [
       {
         "label": "Survey",
@@ -276,11 +276,11 @@
   {
     "title": "26 proper Gaussian amicable pairs",
     "date": "2026-12-09",
-    "size": "small",
-    "note": "Non-real amicable pairs under Pegg's convention, each checked by three independent programs. Three are also proved in Lean.",
+    "size": "big",
+    "note": "Ed Pegg's Neglected Gaussians page asks whether amicable Gaussian integers exist. These are non-real amicable pairs under his convention, each checked by three independent programs, three of them also proved in Lean. Not yet confirmed by Pegg.",
     "links": [
       {
-        "label": "Neglected Gaussians",
+        "label": "The question",
         "href": "https://www.mathpuzzle.com/Gaussians.html"
       }
     ]
@@ -289,18 +289,36 @@
     "title": "A Golomb ruler with quality b = 48.965",
     "date": "2026-12-10",
     "size": "medium",
-    "note": "A Singer ruler over GF(2^23): 8,388,578 marks and length 70,367,419,369,991. The best previously known was 47.70."
+    "note": "A Singer ruler over GF(2^23): 8,388,578 marks and length 70,367,419,369,991. The best we know of before this was 47.70 (Williams, November 2026). Not yet confirmed by the record keepers."
   },
   {
     "title": "No rectangle can be tiled by the squares 1 to n for any n up to 44",
     "date": "2026-12-10",
     "size": "small",
-    "note": "Checked by two separately written solvers. Published searches stopped at n = 32."
+    "note": "Checked to n = 44 by one solver and to n = 43 by a second, separately written one. We found no published search past n = 32."
   },
   {
     "title": "An 11×11 magic square of fourth powers and an 18×18 of fifth powers",
     "date": "2026-12-18",
     "size": "medium",
     "note": "Smaller than the 12×12 and 20×20 listed below, and each checked in Python and PARI/GP. Sent to Christian Boyer on 18 December 2026 and not yet confirmed."
+  },
+  {
+    "title": "A 6×6 additive-multiplicative magic square meeting 27 of its 28 conditions",
+    "date": "2026-09-27",
+    "size": "small",
+    "note": "Partial progress on enigma #6a at multimagie.com, with a proof that this square cannot be completed. Boyer's December 2026 update credits the search."
+  },
+  {
+    "title": "Four open problems that didn't give",
+    "date": "2026-10-18",
+    "size": "small",
+    "note": "No 17-input sorting network with 70 comparators, no 47-multiplication scheme for 4×4 matrices, no perfect 1-factorisation of K₆₄, no Conway 99-graph. Along the way: 29 new 71-comparator sorting networks and 1,071 perfect 1-factorisations from K₁₆ to K₄₆.",
+    "links": [
+      {
+        "label": "Post",
+        "href": "https://dzoba.com/blog/what-didnt-work"
+      }
+    ]
   }
 ]
