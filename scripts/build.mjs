@@ -38,11 +38,14 @@ for (const [i, r] of results.entries()) {
   if (!r.title) errors.push(`${where}: missing title`)
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date ?? '')) errors.push(`${where}: date must be YYYY-MM-DD`)
   if (!SIZES[r.size]) errors.push(`${where}: size must be one of ${Object.keys(SIZES).join(', ')}`)
+  if (!Number.isInteger(r.rank) || r.rank < 1) errors.push(`${where}: rank must be a positive integer`)
   for (const l of r.links ?? []) {
     if (!l.href?.startsWith('https://')) errors.push(`${where}: link ${l.href} is not https`)
     if (!l.label) errors.push(`${where}: link ${l.href} has no label`)
   }
 }
+const ranks = results.map((r) => r.rank)
+if (new Set(ranks).size !== ranks.length) errors.push('results.json: two results share a rank')
 if (errors.length) {
   console.error(errors.join('\n'))
   process.exit(1)
@@ -82,9 +85,9 @@ ${m.items.map((r) => entry(r)).join('\n')}
     </section>`
 }
 
-// Biggest first; newest first within each size.
+// Biggest first; by rank (most impressive first) within each size.
 function sizeSection(k) {
-  const items = results.filter((r) => r.size === k)
+  const items = results.filter((r) => r.size === k).sort((a, b) => a.rank - b.rank)
   if (!items.length) return ''
   return `    <section aria-labelledby="s-${k}">
       <h2 id="s-${k}">${SIZES[k].label}: ${esc(SIZES[k].means)}</h2>

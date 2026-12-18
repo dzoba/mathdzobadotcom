@@ -15,6 +15,7 @@ Add an object to `results.json` and run `npm run build`:
   "title": "A 9-bit Beckett-Gray code",
   "date": "2026-10-31",
   "size": "big",
+  "rank": 6,
   "note": "One short factual line, optional.",
   "links": [{ "label": "Post", "href": "https://dzoba.com/blog/beckett-gray-9" }]
 }
@@ -47,6 +48,11 @@ Pick by what the result does, not by how hard it was:
 
 The page sets each title's type size from this field, so the rating is the
 design. Keep `big` rare.
+
+`rank` orders the biggest-first view within each size: 1 is the most impressive
+result overall, and no two results share a rank. Inserting a result means
+renumbering the ones below it. Sizes and ranks were last reviewed on 2026-12-18
+by GPT-6.3 Astra (via Codex), checked against the sources before applying.
 
 ## What was left off on purpose (2026-12-18)
 
