@@ -98,3 +98,18 @@ Fermat solution, 11×11/18×18 squares. Engineering PRs (OpenCV #30429, SageMath
 - Quantum codes: Michel de Messieres found the same two parameters independently
   and deposited them on Zenodo (record 23303035) on 2026-10-11, a few hours
   before Chris's first email to Grassl.
+
+## Cross-check by claim (2026-12-18)
+
+A grep over every project note (`mathematics`, `pegg-math`, `goldbug`,
+`magic-squares`, `hexaflexagon`, `heesch`, `quantum-tcount`, `venn17`,
+`beckett-gray-codes`) for "new record", "beats the table", "first known",
+"previously unknown", "new lower/upper bound" and "best known" turned up nothing
+beyond the rows above. Every hit was one of:
+
+- a row already listed;
+- a plan or target, such as the 28×28 fifth-power square that the 20×20 and
+  18×18 later beat;
+- someone else's prior work quoted from the literature;
+- an internal step inside a search, such as the three pruning witnesses in
+  `magic-squares/drafts/rank20_common_value.md`.
