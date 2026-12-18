@@ -253,7 +253,7 @@
     "title": "Goldbug numbers larger than 6142",
     "date": "2026-12-02",
     "size": "big",
-    "note": "OEIS A306746 had five terms, and a $4,000 prize was offered for any larger one. Found by construction rather than search: 29 so far, from 36 to 100 digits. An exhaustive search also shows none between 6142 and 1.078×10^12.",
+    "note": "OEIS A306746 had five terms, and a $4,000 prize was offered for any larger one. Found by construction rather than search: 29 so far, from 36 to 100 digits, of which OEIS lists 14. An exhaustive search also shows none between 6142 and 1.078×10^12.",
     "links": [
       {
         "label": "OEIS A306746",
@@ -320,5 +320,29 @@
         "href": "https://dzoba.com/blog/what-didnt-work"
       }
     ]
+  },
+  {
+    "title": "Partial theorems on the 3×3 magic square of squares",
+    "date": "2026-10-26",
+    "size": "small",
+    "note": "Every curve of genus at most 1 on the nine-square surface is one of the known degenerate ones; reciprocity laws that rule out 24–60% of eight-square types at every height; finitely many squares for each fixed spacing on all 12 layouts; and a nine-square needs rank at least 2 on both spacing curves. Unpublished, and checked by AI referees and partly in Lean, not yet by a person."
+  },
+  {
+    "title": "No 3×3 magic square of squares with seven square entries and non-square centre below 10^20",
+    "date": "2026-12-10",
+    "size": "small",
+    "note": "Extends Chaffin's search, which stopped at 10^14, and repeats his square-centre range to 10^28 with independent code. The last decade ran on a single engine. Unpublished."
+  },
+  {
+    "title": "Magic squares of squares over quadratic fields",
+    "date": "2026-10-27",
+    "size": "small",
+    "note": "An infinite family of eight-square magic squares over Q(√−2), and infinitely many inequivalent seven-square ones over Q(√73). These say nothing about the rational problem. Unpublished."
+  },
+  {
+    "title": "No associative 5×5 bimagic square has distinct rational entries",
+    "date": "2026-12-15",
+    "size": "small",
+    "note": "Progress on Boyer's enigma #2, which asks for a 5×5 bimagic square. Unpublished, with a separate AI-written proof as the check."
   }
 ]

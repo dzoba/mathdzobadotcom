@@ -48,6 +48,18 @@ Pick by what the result does, not by how hard it was:
 The page sets each title's type size from this field, so the rating is the
 design. Keep `big` rare.
 
+## What was left off on purpose (2026-12-18)
+
+- Picard rank 426 of the nine-square surface and the VarTODD T-count finding:
+  both say a published paper is wrong and neither has been checked by a person
+  or sent to the authors. Add them after that happens.
+- Not new math: OpenCV median PR, SageMath PR, qLDPC (known code triple),
+  median networks for 5/7/9 (in Smith 1996), the Erdős–Gyárfás census scan.
+- No finding to state: MOLS(10), Kobon, no-three-in-line, skew-Hadamard,
+  polyomino census, 29-Venn, Heesch, big pizza. Rule 30 partials: source gone.
+- Other people's work: Stan Wagon's power-sum counterexample, the 6x6 cubes
+  enigma, third-party repos under msq-ext.
+
 ## Sources to rescan
 
 Blog posts in `~/Developer/dzobadotcom/src/posts/`, arXiv (author Dzoba),
