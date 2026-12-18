@@ -113,3 +113,11 @@ beyond the rows above. Every hit was one of:
 - someone else's prior work quoted from the literature;
 - an internal step inside a search, such as the three pruning witnesses in
   `magic-squares/drafts/rank20_common_value.md`.
+
+Per folder: 37 folders searched, 12 with hits. The hits in boyer-magic-squares,
+min-venn-8, quantum-codes, pegg-math and magic-squares are rows already on the
+page. grants and paid-problems-2026-10 summarise those same rows for grant
+applications. mols10 and related-problems-2026-10 state targets ("a pack of 8
+would be a new record") or quote published papers. next-problem-2026-10 and
+quantum-tcount quote other people's papers. utility-problems is a hypothetical.
+The other 25 folders have no such claim.
