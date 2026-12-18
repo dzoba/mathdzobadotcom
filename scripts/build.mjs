@@ -58,8 +58,9 @@ for (const r of results) {
   months.at(-1).items.push(r)
 }
 
-function entry(r) {
-  const day = String(+r.date.slice(8, 10))
+function entry(r, bySize = false) {
+  const [y, mo, d] = r.date.split('-')
+  const day = bySize ? `${+d} ${MONTHS[+mo - 1].slice(0, 3)}<span class="year">${y}</span>` : String(+d)
   const links = (r.links ?? []).map((l) => `<a href="${esc(l.href)}">${esc(l.label)}</a>`).join('\n            ')
   return `        <li class="entry ${r.size}">
           <time datetime="${r.date}">${day}</time>
@@ -76,7 +77,19 @@ function month(m) {
   return `    <section aria-labelledby="m-${m.key}">
       <h2 id="m-${m.key}">${MONTHS[+mo - 1]} ${y}</h2>
       <ol>
-${m.items.map(entry).join('\n')}
+${m.items.map((r) => entry(r)).join('\n')}
+      </ol>
+    </section>`
+}
+
+// Biggest first; newest first within each size.
+function sizeSection(k) {
+  const items = results.filter((r) => r.size === k)
+  if (!items.length) return ''
+  return `    <section aria-labelledby="s-${k}">
+      <h2 id="s-${k}">${SIZES[k].label}: ${esc(SIZES[k].means)}</h2>
+      <ol>
+${items.map((r) => entry(r, true)).join('\n')}
       </ol>
     </section>`
 }
@@ -89,18 +102,18 @@ const key = Object.entries(SIZES)
   .map(([k, s]) => `<li class="${k}"><span class="sample">${s.label}</span> ${esc(s.means)} (${counts[k]})</li>`)
   .join('\n        ')
 
-const page = (main, title = 'Math results by Chris Dzoba') => `<!doctype html>
+const page = (main, { title = 'Math results by Chris Dzoba', path: urlPath = '/', order = 'newest first', view = 'date' } = {}) => `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2f4f7">
   <title>${esc(title)}</title>
-  <meta name="description" content="${results.length} math results by Chris Dzoba and the AI agents he directs, newest first.">
+  <meta name="description" content="${results.length} math results by Chris Dzoba and the AI agents he directs, ${order}.">
   <meta property="og:title" content="Math results by Chris Dzoba">
   <meta property="og:description" content="${results.length} results so far, newest first, with how big each one is.">
-  <meta property="og:url" content="https://math.dzoba.com/">
-  <link rel="canonical" href="https://math.dzoba.com/">
+  <meta property="og:url" content="https://math.dzoba.com${urlPath}">
+  <link rel="canonical" href="https://math.dzoba.com${urlPath}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -135,6 +148,12 @@ const page = (main, title = 'Math results by Chris Dzoba') => `<!doctype html>
     .key .medium .sample { font-size: 1.3125rem; }
     .key .small .sample { font-size: 1.0625rem; }
 
+    .sort { margin: 1.5rem 0 0; color: var(--slate); font-size: 0.9375rem; display: flex; gap: 1.1rem; align-items: baseline; }
+    .sort [aria-current] { color: var(--ink); font-weight: 500; }
+    .view-size { --gutter: 4.75rem; }
+    .view-size .entry time { line-height: 1.25; }
+    .year { display: block; font-size: 0.8125rem; }
+
     section + section { margin-top: 2.75rem; }
     h2 {
       font-size: 1rem; font-weight: 400; font-style: italic; color: var(--slate);
@@ -167,6 +186,7 @@ const page = (main, title = 'Math results by Chris Dzoba') => `<!doctype html>
       main { padding: 2.75rem 1.1rem 3.5rem; }
       header { padding-left: 0; }
       h1 { font-size: 2.125rem; }
+      .view-size { --gutter: 3.75rem; }
       .big h3 { font-size: 1.5rem; }
       .medium h3 { font-size: 1.1875rem; }
       footer { padding-left: 0; }
@@ -177,7 +197,7 @@ const page = (main, title = 'Math results by Chris Dzoba') => `<!doctype html>
     }
   </style>
 </head>
-<body>
+<body class="view-${view}">
   <main>
 ${main}
   </main>
@@ -185,30 +205,47 @@ ${main}
 </html>
 `
 
-const home = page(`    <header>
+const intro = (view) => `    <header>
       <h1>Math results</h1>
-      <p class="intro">Results found by <a href="https://dzoba.com">Chris Dzoba</a> and the AI agents he directs, mostly Claude and Codex. Each is dated to when it was first found or reported, newest first. The bigger the result, the bigger its title.</p>
+      <p class="intro">Results found by <a href="https://dzoba.com">Chris Dzoba</a> and the AI agents he directs, mostly Claude and Codex. Each is dated to when it was first found or reported. The bigger the result, the bigger its title.</p>
       <ul class="key">
         ${key}
       </ul>
-    </header>
-${months.map(month).join('\n')}
-    <footer>
+      <nav class="sort" aria-label="Order">
+        ${view === 'date' ? '<span aria-current="page">Newest first</span>' : '<a href="/">Newest first</a>'}
+        ${view === 'size' ? '<span aria-current="page">Biggest first</span>' : '<a href="/by-size/">Biggest first</a>'}
+      </nav>
+    </header>`
+
+const footer = `    <footer>
       <p>${results.length} results, updated ${updated}.</p>
       <p><a href="https://dzoba.com">dzoba.com</a><a href="https://arxiv.org/search/?searchtype=author&amp;query=Dzoba%2C+Chris">arXiv</a><a href="https://zenodo.org/search?q=creators.name%3A%22Dzoba%2C%20Chris%22">Zenodo</a><a href="https://github.com/dzoba">GitHub</a></p>
-    </footer>`)
+    </footer>`
+
+const home = page(`${intro('date')}
+${months.map(month).join('\n')}
+${footer}`)
+
+const bySize = page(
+  `${intro('size')}
+${Object.keys(SIZES).map(sizeSection).filter(Boolean).join('\n')}
+${footer}`,
+  { title: 'Math results by size · Chris Dzoba', path: '/by-size/', order: 'biggest first', view: 'size' },
+)
 
 const notFound = page(
   `    <header>
       <h1>No page here</h1>
       <p class="intro">This site is a single list. <a href="/">Go to the list of results</a>.</p>
     </header>`,
-  'Page not found · math.dzoba.com',
+  { title: 'Page not found · math.dzoba.com' },
 )
 
 fs.rmSync(DIST, { recursive: true, force: true })
 fs.mkdirSync(DIST, { recursive: true })
 fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true })
 fs.writeFileSync(path.join(DIST, 'index.html'), home)
+fs.mkdirSync(path.join(DIST, 'by-size'), { recursive: true })
+fs.writeFileSync(path.join(DIST, 'by-size', 'index.html'), bySize)
 fs.writeFileSync(path.join(DIST, '404.html'), notFound)
 console.log(`Built ${results.length} results into dist/ (${counts.big} big, ${counts.medium} medium, ${counts.small} small).`)

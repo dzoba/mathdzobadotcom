@@ -1,7 +1,8 @@
 # CLAUDE.md — math.dzoba.com
 
-A single page listing Chris's math results: title, date, and how big each one
-is. Static, no dependencies. `npm run build` writes `dist/`; pushing to `main`
+Chris's math results: title, date, and how big each one
+is, in two orders: newest first at `/` and biggest first at `/by-size/`.
+Static, no dependencies. `npm run build` writes `dist/`; pushing to `main`
 deploys it through GitHub Pages (same setup as art.dzoba.com). DNS is a GoDaddy
 CNAME `math` -> `dzoba.github.io`; `public/CNAME` holds the custom domain.
 
