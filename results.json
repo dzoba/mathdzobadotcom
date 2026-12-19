@@ -108,7 +108,7 @@
     "title": "Costas arrays of orders 32 and 33: one symmetry family ruled out",
     "date": "2026-10-16",
     "size": "small",
-    "rank": 23,
+    "rank": 25,
     "note": "Excluded nontrivial affine symmetries in the tested cyclic frames of sizes n, n+1 and n+2, including the Welch construction’s symmetry. Other frames and general existence remain open.",
     "links": [
       {
@@ -142,7 +142,7 @@
     "title": "Seven covering arrays below the November 2024 tables",
     "date": "2026-10-17",
     "size": "medium",
-    "rank": 20,
+    "rank": 22,
     "note": "Six strength-3 arrays and one strength-4 array improve Colbourn’s November 2024 snapshot, including 556 rows against 637. The current tables were unavailable for comparison.",
     "links": [
       {
@@ -172,7 +172,7 @@
     "title": "A simple Venn diagram is monotone if it has no local minimum",
     "date": "2026-10-21",
     "size": "small",
-    "rank": 24,
+    "rank": 26,
     "note": "For simple Venn diagrams with at least three curves, monotonicity is equivalent to having no local minimum, and also to having no local maximum. The short proof may already be known.",
     "links": [
       {
@@ -185,7 +185,7 @@
     "title": "No Brunnian alternating link among 370,888 layered 11-Venn wirings",
     "date": "2026-10-21",
     "size": "small",
-    "rank": 27,
+    "rank": 29,
     "note": "Each wiring has an independently checked nontrivial proper sublink. The enumeration covers cylindrical wirings and has no independently established completeness proof.",
     "links": [
       {
@@ -258,14 +258,14 @@
     "title": "Record magic squares of fourth powers (12×12) and fifth powers (20×20)",
     "date": "2026-11-22",
     "size": "medium",
-    "rank": 19,
+    "rank": 20,
     "note": "Boyer's December 2026 multimagie update lists both. A 14×14 of fourth powers came a day earlier. Both have since been beaten by the 11×11 and 18×18."
   },
   {
     "title": "Candidate flexagon designs found by rigid-fold simulation",
     "date": "2026-11-29",
     "size": "small",
-    "rank": 29,
+    "rank": 31,
     "note": "The simulator produced several designs we could not locate in the literature, including a ten-faced square flexagon. Physical folding and novelty remain unconfirmed.",
     "links": [
       {
@@ -328,28 +328,28 @@
     "title": "No rectangle can be tiled by one square of each side length 1 through n for 2 ≤ n ≤ 44",
     "date": "2026-12-10",
     "size": "small",
-    "rank": 26,
+    "rank": 28,
     "note": "Two separately written solvers using the same method exclude every case through 43, and one finished all cases at 44. The furthest published search we found stopped at 32."
   },
   {
     "title": "An 11×11 magic square of fourth powers and an 18×18 of fifth powers",
     "date": "2026-12-18",
     "size": "medium",
-    "rank": 18,
-    "note": "Smaller than the 12×12 and 20×20 listed below, and each checked in Python and PARI/GP. Sent to Christian Boyer on 18 December 2026 and not yet confirmed."
+    "rank": 19,
+    "note": "Smaller than the 12×12 and 20×20 listed below, and each checked in Python and PARI/GP. Christian Boyer confirmed both as records on 19 December 2026."
   },
   {
     "title": "A 6×6 additive-multiplicative near-miss meeting 27 of 28 conditions",
     "date": "2026-09-27",
     "size": "medium",
-    "rank": 22,
+    "rank": 24,
     "note": "Improves Morgenstern's 26 of 28, the best Boyer lists. All 14 sums and 13 of the 14 products agree."
   },
   {
     "title": "Four unsuccessful searches and 29 additional 71-comparator sorting networks",
     "date": "2026-10-18",
     "size": "small",
-    "rank": 28,
+    "rank": 30,
     "note": "Found no 70-comparator network on 17 inputs, characteristic-zero 47-multiplication scheme, perfect 1-factorisation of K₆₄ or Conway 99-graph. Found 29 distinct 71-comparator networks and 1,071 perfect 1-factorisations at smaller orders.",
     "links": [
       {
@@ -369,14 +369,14 @@
     "title": "No seven-square 3×3 magic square found with non-square centre below 10^20",
     "date": "2026-12-10",
     "size": "small",
-    "rank": 25,
+    "rank": 27,
     "note": "Extends the search from 10^14 to 10^20 and repeats the square-centre search to 10^28. The final decade lacks a full independent replay, and a GPU verification issue prevents an unconditional exclusion."
   },
   {
     "title": "Infinite families of seven- and eight-square magic squares over quadratic fields",
     "date": "2026-10-27",
     "size": "small",
-    "rank": 21,
+    "rank": 23,
     "note": "Infinitely many eight-square examples over Q(√−2) and infinitely many inequivalent seven-square examples over Q(√73). Neither settles the rational problem. Unpublished."
   },
   {
@@ -385,5 +385,19 @@
     "size": "small",
     "rank": 12,
     "note": "An unpublished arithmetic proof excludes the entire associative subclass of Boyer’s enigma #2. A separate AI proof reduces it to Akram Younso’s earlier rational-point theorem. The general problem remains open."
+  },
+  {
+    "title": "A 32×32 magic square of seventh powers",
+    "date": "2026-12-18",
+    "size": "medium",
+    "rank": 18,
+    "note": "The smallest on Boyer's list were Toshihiro Shirakawa's 144×144 magic and 64×64 semi-magic squares (2013). Magic 38×38, 34×34 and 33×33 squares came first the same day. Checked in Python and PARI/GP; Christian Boyer confirmed it as a record on 19 December 2026."
+  },
+  {
+    "title": "A 24×24 semi-magic square of sixth powers",
+    "date": "2026-12-18",
+    "size": "medium",
+    "rank": 21,
+    "note": "Rows and columns only. Smaller than the 36×36 semi-magic squares on Boyer's list. A 40 core-hour search for a 24×24 magic square of sixth powers found none."
   }
 ]
