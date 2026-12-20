@@ -286,6 +286,10 @@
     "note": "OEIS A306746 had five terms, and a $4,000 prize was offered for any larger one. Built by construction rather than search: 29 so far, from 36 to 100 digits, of which OEIS lists 14. They also contradict Bożek's Conjecture 6.1. An exhaustive search shows none between 6142 and 1.078×10^12.",
     "links": [
       {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.goldbug-numbers-beyond-6142"
+      },
+      {
         "label": "OEIS A306746",
         "href": "https://oeis.org/A306746"
       }
