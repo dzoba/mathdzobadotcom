@@ -363,14 +363,38 @@
     "date": "2026-10-26",
     "size": "big",
     "rank": 5,
-    "note": "An unpublished proof identifies all 128 conics, answering Auel–Singer’s Remark A.2, and classifies every curve of geometric genus at most one on the resolution. Further results give fixed-spacing finiteness and rank restrictions. AI-reviewed, with selected arithmetic results formalized in Lean."
+    "note": "A proof identifies all 128 conics, answering Auel–Singer’s Remark A.2, and classifies every curve of geometric genus at most one on the resolution. Further results give fixed-spacing finiteness and rank restrictions. AI-reviewed, with selected arithmetic results formalized in Lean.",
+    "links": [
+      {
+        "label": "alphaXiv: Paper B",
+        "href": "https://www.alphaxiv.org/abs/2612.low-genus-curves-rank-magic-squares-of-squares"
+      },
+      {
+        "label": "alphaXiv: Paper A",
+        "href": "https://www.alphaxiv.org/abs/2612.seven-eight-square-entries-magic-square"
+      },
+      {
+        "label": "Proofs and files",
+        "href": "https://github.com/dzoba/magic-squares/tree/main/squares-of-squares"
+      }
+    ]
   },
   {
     "title": "No seven-square 3×3 magic square found with non-square centre below 10^20",
     "date": "2026-12-10",
     "size": "small",
     "rank": 27,
-    "note": "Extends the search from 10^14 to 10^20 and repeats the square-centre search to 10^28. The final decade lacks a full independent replay, and a GPU verification issue prevents an unconditional exclusion."
+    "note": "Extends the search from 10^14 to 10^20 and repeats the square-centre search to 10^28. The final decade lacks a full independent replay, and a GPU verification issue prevents an unconditional exclusion.",
+    "links": [
+      {
+        "label": "alphaXiv: Paper A",
+        "href": "https://www.alphaxiv.org/abs/2612.seven-eight-square-entries-magic-square"
+      },
+      {
+        "label": "Proofs and files",
+        "href": "https://github.com/dzoba/magic-squares/tree/main/squares-of-squares"
+      }
+    ]
   },
   {
     "title": "Infinite families of seven- and eight-square magic squares over quadratic fields",

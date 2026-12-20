@@ -30,7 +30,7 @@ Add an object to `results.json` and run `npm run build`:
   existing entry's numbers if it is the same work continuing. Keep the date of
   the first find.
 - Only link to public things: dzoba.com posts that are already live (not
-  future-dated drafts), arXiv, Zenodo, OEIS, public GitHub repos, public
+  future-dated drafts), arXiv, alphaXiv, Zenodo, OEIS, public GitHub repos, public
   tables. Never link to or quote private email.
 - Only list results that are Chris's (with his agents). Other people's results
   that show up in his email or repos don't go here.
@@ -69,6 +69,6 @@ by GPT-6.3 Astra (via Codex), checked against the sources before applying.
 
 ## Sources to rescan
 
-Blog posts in `~/Developer/dzobadotcom/src/posts/`, arXiv (author Dzoba),
+Blog posts in `~/Developer/dzobadotcom/src/posts/`, arXiv and alphaXiv (author Dzoba),
 Zenodo (creator "Dzoba, Chris"), OEIS edits, repos in `~/Developer`, and sent
 mail to table maintainers and authors.
