@@ -2,7 +2,7 @@
 // Builds math.dzoba.com into dist/. No dependencies beyond Node 20+.
 //
 //   results.json   the list of results (hand-edited, the only content file)
-//   public/        copied to dist/ as is (CNAME, favicon)
+//   public/        copied to dist/ as is (CNAME, favicon, og.jpg; see scripts/og/card.html)
 //
 // The build validates every entry and fails on a bad date, an unknown size,
 // or a link that is not https. See CLAUDE.md for what the sizes mean.
@@ -113,9 +113,21 @@ const page = (main, { title = 'Math results by Chris Dzoba', path: urlPath = '/'
   <meta name="theme-color" content="#f2f4f7">
   <title>${esc(title)}</title>
   <meta name="description" content="${results.length} math results by Chris Dzoba and the AI agents he directs, ${order}.">
-  <meta property="og:title" content="Math results by Chris Dzoba">
-  <meta property="og:description" content="${results.length} results so far, newest first, with how big each one is.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="math.dzoba.com">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${results.length} math results by Chris Dzoba and the AI agents he directs, from settled open questions to new records and small finds, ${order}.">
   <meta property="og:url" content="https://math.dzoba.com${urlPath}">
+  <meta property="og:image" content="https://math.dzoba.com/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Math results by Chris Dzoba, beside a simple symmetric Venn diagram with 17 curves">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${esc(title)}">
+  <meta name="twitter:description" content="${results.length} math results by Chris Dzoba and the AI agents he directs, ${order}.">
+  <meta name="twitter:image" content="https://math.dzoba.com/og.jpg">
+  <meta name="twitter:image:alt" content="Math results by Chris Dzoba, beside a simple symmetric Venn diagram with 17 curves">
   <link rel="canonical" href="https://math.dzoba.com${urlPath}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
